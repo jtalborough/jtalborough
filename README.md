@@ -19,10 +19,11 @@
 ## Live feed
 
 <!-- FEED:START -->
+- Opened [orca#51874](https://github.com/stablyai/orca/pull/51874) — Add a Workspace Context plugin for editing agent instructions and skills — 2026-11-28
+- Pushed to [orca](https://github.com/jtalborough/orca/commit/8871259b3041a1d991c45a25970d4a5bac624a29) — Open Context files in Orca’s Markdown editor — 2026-11-28
 - Updated [codex#43057](https://github.com/openai/codex/issues/43057) — Codex desktop: pending question interface disappears after switching tabs and does not return — 2026-11-26
 - Opened [orca#49041](https://github.com/stablyai/orca/pull/49041) — feat(tasks): show and edit the Linear project in the issues view — 2026-11-25
 - Opened [orca#49040](https://github.com/stablyai/orca/issues/49040) — [Feature): Show and edit the project in the Linear issues view — 2026-11-25
-- Pushed to [orca](https://github.com/jtalborough/orca/commit/248499d1125f9cd752c547bfe7578123c23e3578) — docs(cli): specify the environment for remote worktree parents — 2026-11-21
 - Opened [orca#1](https://github.com/jtalborough/orca/pull/1) — docs(cli): explain how to keep agent handoffs under their parent — 2026-11-21
 - Opened [orca#46349](https://github.com/stablyai/orca/pull/46349) — docs(cli): explain how to keep agent handoffs under their parent — 2026-11-21
 - Opened [orca#46348](https://github.com/stablyai/orca/issues/46348) — Document parent selection for related agent handoffs — 2026-11-21
@@ -56,7 +57,6 @@
 - Closed [omnigent#4](https://github.com/jtalborough/omnigent/issues/4) — github_scope write_branches is literal names only, so feature-branch prefixes like rai/* cannot be allowed — 2026-11-10
 - Merged [omnigent#5](https://github.com/jtalborough/omnigent/pull/5) — github_scope write_branches globs and zygote harness sys.argv — 2026-11-10
 - Opened [omnigent#2](https://github.com/jtalborough/omnigent/issues/2) — Hermes zygote fork drops --conversation-id from sys.argv, so policy hooks and Omnigent MCP tools never load — 2026-11-10
-- Merged [maillard#8](https://github.com/jtalborough/maillard/pull/8) — Let drop labels use a short letter series — 2026-10-30
 <!-- FEED:END -->
 
 [LinkedIn](https://linkedin.com/in/jason-alborough) · [jason@designbuildautomate.io](mailto:jason@designbuildautomate.io)
