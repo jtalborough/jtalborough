@@ -19,6 +19,7 @@
 ## Live feed
 
 <!-- FEED:START -->
+- Pushed to [ftc-roosterbots-code](https://github.com/jtalborough/ftc-roosterbots-code/commit/8d63d9a9c2fadcccd294c95bbeee6a15c6ad1d83) — Update FTC diagnostic OpMode joystick strafe directions and flywheel controls — 2026-12-04
 - Opened [orca#51874](https://github.com/stablyai/orca/pull/51874) — Add a Workspace Context plugin for editing agent instructions and skills — 2026-11-28
 - Pushed to [orca](https://github.com/jtalborough/orca/commit/8871259b3041a1d991c45a25970d4a5bac624a29) — Open Context files in Orca’s Markdown editor — 2026-11-28
 - Updated [codex#43057](https://github.com/openai/codex/issues/43057) — Codex desktop: pending question interface disappears after switching tabs and does not return — 2026-11-26
