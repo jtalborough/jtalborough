@@ -12,7 +12,7 @@
 ## Tools I built for myself
 
 - **[Maillard](https://github.com/jtalborough/maillard)**: an AI roast copilot for the Kaleido M10 coffee roaster.
-- **[Magpie](https://github.com/jtalborough/magpie)**: an AI-run storage manager for the home and workshop.
+- **[Magpie](https://github.com/jtalborough/magpie)**: an AI storage manager for the home and workshop.
 - **[barCall](https://github.com/jtalborough/barCall)**: a macOS menu-bar app to join Zoom, Teams, and Webex calls.
 - **jOS**: my personal operating system for running work and life with AI agents.
 
