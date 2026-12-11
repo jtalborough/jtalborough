@@ -19,6 +19,10 @@
 ## Live feed
 
 <!-- FEED:START -->
+- Merged [magpie#6](https://github.com/jtalborough/magpie/pull/6) — Add items directly to drawers and honor named destinations in chat — 2026-12-11
+- Pushed to [magpie](https://github.com/jtalborough/magpie/commit/1427c92a03aa589311aaaaa9f6ad64b41ef721c1) — Add items directly to drawers and honor named destinations in chat (#6) — 2026-12-11
+- Merged [magpie#5](https://github.com/jtalborough/magpie/pull/5) — Restore Chromium installation on the Ubuntu 26.04 publish runner — 2026-12-11
+- Merged [magpie#4](https://github.com/jtalborough/magpie/pull/4) — Make places easier to browse and edit — 2026-12-11
 - Pushed to [ftc-roosterbots-code](https://github.com/jtalborough/ftc-roosterbots-code/commit/8d63d9a9c2fadcccd294c95bbeee6a15c6ad1d83) — Update FTC diagnostic OpMode joystick strafe directions and flywheel controls — 2026-12-04
 - Opened [orca#51874](https://github.com/stablyai/orca/pull/51874) — Add a Workspace Context plugin for editing agent instructions and skills — 2026-11-28
 - Pushed to [orca](https://github.com/jtalborough/orca/commit/8871259b3041a1d991c45a25970d4a5bac624a29) — Open Context files in Orca’s Markdown editor — 2026-11-28
@@ -45,10 +49,6 @@
 - Updated [orca#7015](https://github.com/stablyai/orca/pull/7015) — Folder card icons + non-destructive workspace archive — 2026-11-15
 - Updated [orca#6903](https://github.com/stablyai/orca/pull/6903) — feat(sidebar): decouple groups from Group by with a Show groups toggle — 2026-11-15
 - Pushed to [curator-feed-903783cf](https://github.com/jtalborough/curator-feed-903783cf/commit/7d4195999ceffb65d82fe5084d62f2e357792218) — Update feed (2026-11-14 05:10) — 2026-11-14
-- Opened [magpie#3](https://github.com/jtalborough/magpie/pull/3) — jco: builder templates magpie-code and magpie-cabinet — 2026-11-11
-- Merged [magpie#2](https://github.com/jtalborough/magpie/pull/2) — Fix the 5 failing tests on main — 2026-11-11
-- Pushed to [magpie](https://github.com/jtalborough/magpie/commit/740e79cf8b3144c58451869501cd7b460f234a0c) — Fix the 5 failing tests on main (#2) — 2026-11-11
-- Opened [omnigent#9](https://github.com/jtalborough/omnigent/pull/9) — fix: make Hermes per-turn subprocess timeout configurable — 2026-11-11
 <!-- FEED:END -->
 
 [LinkedIn](https://linkedin.com/in/jtalborough) · [jason@designbuildautomate.io](mailto:jason@designbuildautomate.io)
