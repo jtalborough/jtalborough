@@ -19,8 +19,8 @@
 ## Live feed
 
 <!-- FEED:START -->
-- Merged [magpie#6](https://github.com/jtalborough/magpie/pull/6) — Add items directly to drawers and honor named destinations in chat — 2026-12-11
 - Pushed to [magpie](https://github.com/jtalborough/magpie/commit/1427c92a03aa589311aaaaa9f6ad64b41ef721c1) — Add items directly to drawers and honor named destinations in chat (#6) — 2026-12-11
+- Merged [magpie#6](https://github.com/jtalborough/magpie/pull/6) — Add items directly to drawers and honor named destinations in chat — 2026-12-11
 - Merged [magpie#5](https://github.com/jtalborough/magpie/pull/5) — Restore Chromium installation on the Ubuntu 26.04 publish runner — 2026-12-11
 - Merged [magpie#4](https://github.com/jtalborough/magpie/pull/4) — Make places easier to browse and edit — 2026-12-11
 - Pushed to [ftc-roosterbots-code](https://github.com/jtalborough/ftc-roosterbots-code/commit/8d63d9a9c2fadcccd294c95bbeee6a15c6ad1d83) — Update FTC diagnostic OpMode joystick strafe directions and flywheel controls — 2026-12-04
