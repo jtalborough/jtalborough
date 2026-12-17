@@ -19,8 +19,9 @@
 ## Live feed
 
 <!-- FEED:START -->
+- Pushed to [magpie](https://github.com/jtalborough/magpie/commit/2b809930c19a4ca1cf1f70f6c735183552b05abf) — Give each matching Magpie bin a distinct color (#8) — 2026-12-16
+- Merged [magpie#8](https://github.com/jtalborough/magpie/pull/8) — Give each matching cabinet bin a distinct find color — 2026-12-16
 - Merged [magpie#7](https://github.com/jtalborough/magpie/pull/7) — Redesign Magpie drawer browsing, chat and inventory navigation — 2026-12-16
-- Pushed to [magpie](https://github.com/jtalborough/magpie/commit/ad2e58fed4019523d23f2f9f5212aa60f79e0e70) — Refine Magpie and save cabinet drawer order (#7) — 2026-12-16
 - Merged [magpie#6](https://github.com/jtalborough/magpie/pull/6) — Add items directly to drawers and honor named destinations in chat — 2026-12-11
 - Merged [magpie#5](https://github.com/jtalborough/magpie/pull/5) — Restore Chromium installation on the Ubuntu 26.04 publish runner — 2026-12-11
 - Merged [magpie#4](https://github.com/jtalborough/magpie/pull/4) — Make places easier to browse and edit — 2026-12-11
@@ -37,12 +38,11 @@
 - Opened [orca#45515](https://github.com/stablyai/orca/issues/45515) — [Feature): Show single-workspace projects as one row inside project groups — 2026-11-20
 - Opened [orca#44072](https://github.com/stablyai/orca/pull/44072) — fix(sidebar): align folder and Git workspace card identities — 2026-11-18
 - Opened [orca#44071](https://github.com/stablyai/orca/issues/44071) — [Bug): Folder and Git workspace cards use inconsistent title alignment — 2026-11-18
+- Closed [goat#3673](https://github.com/goat-si/goat/pull/3673) — fix(agents): distinguish shared SSH terminals from remote agents — 2026-11-18
 - Pushed to [maillard](https://github.com/jtalborough/maillard/commit/c941f7f5bb39d93e3fc0a3393cfcff15f7dbda44) — Merge pull request #11 from jtalborough/fix/dashboard-asset-versioning — 2026-11-18
 - Merged [maillard#11](https://github.com/jtalborough/maillard/pull/11) — Fingerprint Maillard dashboard assets across releases — 2026-11-18
 - Closed [maillard#9](https://github.com/jtalborough/maillard/issues/9) — Fix charge-based timer and label printing/numbering workflow — 2026-11-18
 - Merged [maillard#10](https://github.com/jtalborough/maillard/pull/10) — Start roast time at charge and restore label printing — 2026-11-18
-- Pushed to [goat](https://github.com/jtalborough/goat/commit/c3b0e8b421f689760bff16561096ef15c10cc4f9) — feat(desktop): opt into using the fork as the main GOAT app — 2026-11-17
-- Opened [goat#3673](https://github.com/goat-si/goat/pull/3673) — fix(agents): distinguish shared SSH terminals from remote agents — 2026-11-17
 <!-- FEED:END -->
 
 [LinkedIn](https://linkedin.com/in/jtalborough) · [jason@designbuildautomate.io](mailto:jason@designbuildautomate.io)
