@@ -36,13 +36,8 @@
 - Opened [orca#46348](https://github.com/stablyai/orca/issues/46348) — Document parent selection for related agent handoffs — 2026-11-21
 - Opened [orca#45518](https://github.com/stablyai/orca/pull/45518) — fix(sidebar): Show single-workspace projects as one row — 2026-11-20
 - Opened [orca#45515](https://github.com/stablyai/orca/issues/45515) — [Feature): Show single-workspace projects as one row inside project groups — 2026-11-20
-- Opened [orca#44072](https://github.com/stablyai/orca/pull/44072) — fix(sidebar): align folder and Git workspace card identities — 2026-11-18
-- Opened [orca#44071](https://github.com/stablyai/orca/issues/44071) — [Bug): Folder and Git workspace cards use inconsistent title alignment — 2026-11-18
-- Closed [goat#3673](https://github.com/goat-si/goat/pull/3673) — fix(agents): distinguish shared SSH terminals from remote agents — 2026-11-18
-- Pushed to [maillard](https://github.com/jtalborough/maillard/commit/c941f7f5bb39d93e3fc0a3393cfcff15f7dbda44) — Merge pull request #11 from jtalborough/fix/dashboard-asset-versioning — 2026-11-18
-- Merged [maillard#11](https://github.com/jtalborough/maillard/pull/11) — Fingerprint Maillard dashboard assets across releases — 2026-11-18
-- Closed [maillard#9](https://github.com/jtalborough/maillard/issues/9) — Fix charge-based timer and label printing/numbering workflow — 2026-11-18
-- Merged [maillard#10](https://github.com/jtalborough/maillard/pull/10) — Start roast time at charge and restore label printing — 2026-11-18
+- Updated [orca#44071](https://github.com/stablyai/orca/issues/44071) — [Bug): Folder and Git workspace cards use inconsistent title alignment — 2026-11-18
+- Updated [orca#44072](https://github.com/stablyai/orca/pull/44072) — fix(sidebar): align folder and Git workspace card identities — 2026-11-18
 <!-- FEED:END -->
 
 [LinkedIn](https://linkedin.com/in/jtalborough) · [jason@designbuildautomate.io](mailto:jason@designbuildautomate.io)
