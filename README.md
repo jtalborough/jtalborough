@@ -19,23 +19,16 @@
 ## Live feed
 
 <!-- FEED:START -->
-- Pushed to [magpie](https://github.com/jtalborough/magpie/commit/2b809930c19a4ca1cf1f70f6c735183552b05abf) — Give each matching Magpie bin a distinct color (#8) — 2026-12-16
-- Merged [magpie#8](https://github.com/jtalborough/magpie/pull/8) — Give each matching cabinet bin a distinct find color — 2026-12-16
-- Merged [magpie#7](https://github.com/jtalborough/magpie/pull/7) — Redesign Magpie drawer browsing, chat and inventory navigation — 2026-12-16
-- Merged [magpie#6](https://github.com/jtalborough/magpie/pull/6) — Add items directly to drawers and honor named destinations in chat — 2026-12-11
-- Merged [magpie#5](https://github.com/jtalborough/magpie/pull/5) — Restore Chromium installation on the Ubuntu 26.04 publish runner — 2026-12-11
-- Merged [magpie#4](https://github.com/jtalborough/magpie/pull/4) — Make places easier to browse and edit — 2026-12-11
 - Pushed to [ftc-roosterbots-code](https://github.com/jtalborough/ftc-roosterbots-code/commit/8d63d9a9c2fadcccd294c95bbeee6a15c6ad1d83) — Update FTC diagnostic OpMode joystick strafe directions and flywheel controls — 2026-12-04
 - Opened [orca#51874](https://github.com/stablyai/orca/pull/51874) — Add a Workspace Context plugin for editing agent instructions and skills — 2026-11-28
 - Pushed to [orca](https://github.com/jtalborough/orca/commit/8871259b3041a1d991c45a25970d4a5bac624a29) — Open Context files in Orca’s Markdown editor — 2026-11-28
 - Updated [codex#43057](https://github.com/openai/codex/issues/43057) — Codex desktop: pending question interface disappears after switching tabs and does not return — 2026-11-26
 - Opened [orca#49041](https://github.com/stablyai/orca/pull/49041) — feat(tasks): show and edit the Linear project in the issues view — 2026-11-25
 - Opened [orca#49040](https://github.com/stablyai/orca/issues/49040) — [Feature): Show and edit the project in the Linear issues view — 2026-11-25
+- Updated [orca#45518](https://github.com/stablyai/orca/pull/45518) — fix(sidebar): Show single-workspace projects as one row — 2026-11-23
 - Opened [orca#1](https://github.com/jtalborough/orca/pull/1) — docs(cli): explain how to keep agent handoffs under their parent — 2026-11-21
 - Opened [orca#46349](https://github.com/stablyai/orca/pull/46349) — docs(cli): explain how to keep agent handoffs under their parent — 2026-11-21
 - Opened [orca#46348](https://github.com/stablyai/orca/issues/46348) — Document parent selection for related agent handoffs — 2026-11-21
-- Opened [orca#45518](https://github.com/stablyai/orca/pull/45518) — fix(sidebar): Show single-workspace projects as one row — 2026-11-20
-- Opened [orca#45515](https://github.com/stablyai/orca/issues/45515) — [Feature): Show single-workspace projects as one row inside project groups — 2026-11-20
 <!-- FEED:END -->
 
 [LinkedIn](https://linkedin.com/in/jtalborough) · [jason@designbuildautomate.io](mailto:jason@designbuildautomate.io)
