@@ -19,6 +19,18 @@
 ## Live feed
 
 <!-- FEED:START -->
+- Updated [orca#7015](https://github.com/stablyai/orca/pull/7015) — Folder card icons + non-destructive workspace archive — 2026-12-24
+- Updated [orca#7023](https://github.com/stablyai/orca/pull/7023) — Fix project group move and management actions — 2026-12-24
+- Opened [orca#80502](https://github.com/stablyai/orca/issues/80502) — [Feature): Rename or delete a project group from a workspace’s context menu — 2026-12-24
+- Opened [orca#80501](https://github.com/stablyai/orca/issues/80501) — [Feature): Hide and restore individual workspaces with a sidebar archive filter — 2026-12-24
+- Updated [orca#6903](https://github.com/stablyai/orca/pull/6903) — feat(sidebar): decouple groups from Group by with a Show groups toggle — 2026-12-24
+- Updated [orca#6900](https://github.com/stablyai/orca/pull/6900) — feat(sidebar): add ascending/descending order to workspace sort — 2026-12-24
+- Updated [orca#6902](https://github.com/stablyai/orca/pull/6902) — feat(sidebar): add "Open as folder" to nested-repo import — 2026-12-24
+- Opened [orca#80500](https://github.com/stablyai/orca/issues/80500) — [Feature): Toggle project group headings in the None and Project sidebar views — 2026-12-24
+- Opened [orca#80499](https://github.com/stablyai/orca/issues/80499) — [Feature): Reverse the workspace sort order in the sidebar — 2026-12-24
+- Opened [orca#80496](https://github.com/stablyai/orca/issues/80496) — [Feature): Offer Open as Folder while nested repositories are still selected — 2026-12-24
+- Opened [orca#80491](https://github.com/stablyai/orca/issues/80491) — [Feature): Add an example plugin for editing local agent instructions and skills — 2026-12-24
+- Closed [orca#6898](https://github.com/stablyai/orca/pull/6898) — feat(sidebar): show project name on worktree rows in header-less views — 2026-12-23
 - Updated [orca#45515](https://github.com/stablyai/orca/issues/45515) — [Feature): Show single-workspace projects as one row inside project groups — 2026-12-23
 - Pushed to [ftc-roosterbots-code](https://github.com/jtalborough/ftc-roosterbots-code/commit/8d63d9a9c2fadcccd294c95bbeee6a15c6ad1d83) — Update FTC diagnostic OpMode joystick strafe directions and flywheel controls — 2026-12-04
 - Opened [orca#51874](https://github.com/stablyai/orca/pull/51874) — Add a Workspace Context plugin for editing agent instructions and skills — 2026-11-28
@@ -26,7 +38,6 @@
 - Updated [codex#43057](https://github.com/openai/codex/issues/43057) — Codex desktop: pending question interface disappears after switching tabs and does not return — 2026-11-26
 - Opened [orca#49041](https://github.com/stablyai/orca/pull/49041) — feat(tasks): show and edit the Linear project in the issues view — 2026-11-25
 - Opened [orca#49040](https://github.com/stablyai/orca/issues/49040) — [Feature): Show and edit the project in the Linear issues view — 2026-11-25
-- Updated [orca#45518](https://github.com/stablyai/orca/pull/45518) — fix(sidebar): Show single-workspace projects as one row — 2026-11-23
 <!-- FEED:END -->
 
 [LinkedIn](https://linkedin.com/in/jtalborough) · [jason@designbuildautomate.io](mailto:jason@designbuildautomate.io)
