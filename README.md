@@ -19,6 +19,9 @@
 ## Live feed
 
 <!-- FEED:START -->
+- Merged [maillard#12](https://github.com/jtalborough/maillard/pull/12) — Item 137 — Default live advice and planning to Claude Opus 5.6 — 2026-12-26
+- Pushed to [maillard](https://github.com/jtalborough/maillard/commit/a5a34c389857a6ac2b70efbb8a019532e3ff5a99) — Default live and planning requests to Claude Opus 5.6 and read text after thinking blocks (#12) — 2026-12-26
+- Merged [maillard#13](https://github.com/jtalborough/maillard/pull/13) — Keep roast and safety monitors attached across reconnects and reset AI memory on charge — 2026-12-26
 - Updated [orca#6900](https://github.com/stablyai/orca/pull/6900) — feat(sidebar): add ascending/descending order to workspace sort — 2026-12-25
 - Updated [orca#7023](https://github.com/stablyai/orca/pull/7023) — fix(sidebar): manage the current project group from a workspace — 2026-12-25
 - Updated [orca#6903](https://github.com/stablyai/orca/pull/6903) — feat(sidebar): decouple groups from Group by with a Show groups toggle — 2026-12-25
