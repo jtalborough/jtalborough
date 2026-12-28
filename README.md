@@ -19,8 +19,10 @@
 ## Live feed
 
 <!-- FEED:START -->
-- Merged [maillard#12](https://github.com/jtalborough/maillard/pull/12) — Item 137 — Default live advice and planning to Claude Opus 5.6 — 2026-12-26
+- Opened [maillard#15](https://github.com/jtalborough/maillard/pull/15) — Keep History label drafts and support exact reprints and corrected bag labels — 2026-12-27
+- Opened [maillard#14](https://github.com/jtalborough/maillard/pull/14) — Bound live AI decisions and report manual fallback causes with Haiku as default — 2026-12-27
 - Pushed to [maillard](https://github.com/jtalborough/maillard/commit/a5a34c389857a6ac2b70efbb8a019532e3ff5a99) — Default live and planning requests to Claude Opus 5.6 and read text after thinking blocks (#12) — 2026-12-26
+- Merged [maillard#12](https://github.com/jtalborough/maillard/pull/12) — Item 137 — Default live advice and planning to Claude Opus 5.6 — 2026-12-26
 - Merged [maillard#13](https://github.com/jtalborough/maillard/pull/13) — Keep roast and safety monitors attached across reconnects and reset AI memory on charge — 2026-12-26
 - Updated [orca#6900](https://github.com/stablyai/orca/pull/6900) — feat(sidebar): add ascending/descending order to workspace sort — 2026-12-25
 - Updated [orca#7023](https://github.com/stablyai/orca/pull/7023) — fix(sidebar): manage the current project group from a workspace — 2026-12-25
@@ -31,6 +33,7 @@
 - Updated [orca#45518](https://github.com/stablyai/orca/pull/45518) — fix(sidebar): Show single-workspace projects as one row — 2026-12-25
 - Updated [orca#49041](https://github.com/stablyai/orca/pull/49041) — feat(tasks): show and edit the Linear project in the issues view — 2026-12-25
 - Updated [orca#46349](https://github.com/stablyai/orca/pull/46349) — docs(cli): explain how to keep agent handoffs under their parent — 2026-12-25
+- Updated [orca#51874](https://github.com/stablyai/orca/pull/51874) — Add a Workspace Context plugin for editing agent instructions and skills — 2026-12-25
 - Pushed to [orca](https://github.com/jtalborough/orca/commit/47a6a7c46aef4b938977d9e8fdab16cd432bd62f) — Apply reverse order to folder workspaces and their keyboard shortcuts — 2026-12-24
 - Updated [orca#1](https://github.com/jtalborough/orca/pull/1) — docs(cli): explain how to keep agent handoffs under their parent — 2026-12-24
 - Opened [orca#80502](https://github.com/stablyai/orca/issues/80502) — [Feature): Rename or delete a project group from a workspace’s context menu — 2026-12-24
@@ -42,8 +45,6 @@
 - Closed [orca#6898](https://github.com/stablyai/orca/pull/6898) — feat(sidebar): show project name on worktree rows in header-less views — 2026-12-23
 - Updated [orca#49040](https://github.com/stablyai/orca/issues/49040) — [Feature): Show and edit the project in the Linear issues view — 2026-12-23
 - Updated [orca#45515](https://github.com/stablyai/orca/issues/45515) — [Feature): Show single-workspace projects as one row inside project groups — 2026-12-23
-- Pushed to [ftc-roosterbots-code](https://github.com/jtalborough/ftc-roosterbots-code/commit/8d63d9a9c2fadcccd294c95bbeee6a15c6ad1d83) — Update FTC diagnostic OpMode joystick strafe directions and flywheel controls — 2026-12-04
-- Opened [orca#51874](https://github.com/stablyai/orca/pull/51874) — Add a Workspace Context plugin for editing agent instructions and skills — 2026-11-28
 <!-- FEED:END -->
 
 [LinkedIn](https://linkedin.com/in/jtalborough) · [jason@designbuildautomate.io](mailto:jason@designbuildautomate.io)
