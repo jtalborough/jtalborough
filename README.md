@@ -19,9 +19,10 @@
 ## Live feed
 
 <!-- FEED:START -->
-- Opened [maillard#15](https://github.com/jtalborough/maillard/pull/15) — Keep History label drafts and support exact reprints and corrected bag labels — 2026-12-27
-- Opened [maillard#14](https://github.com/jtalborough/maillard/pull/14) — Bound live AI decisions and report manual fallback causes with Haiku as default — 2026-12-27
-- Pushed to [maillard](https://github.com/jtalborough/maillard/commit/a5a34c389857a6ac2b70efbb8a019532e3ff5a99) — Default live and planning requests to Claude Opus 5.6 and read text after thinking blocks (#12) — 2026-12-26
+- Merged [maillard#15](https://github.com/jtalborough/maillard/pull/15) — Keep History label drafts and support exact reprints and corrected bag labels — 2026-12-29
+- Pushed to [maillard](https://github.com/jtalborough/maillard/commit/c069204342b4b43bdd134655d4562a8d5bcd45dd) — Persist History label drafts, archive bag jobs and support corrected copies (#15) — 2026-12-29
+- Merged [maillard#14](https://github.com/jtalborough/maillard/pull/14) — Bound live AI decisions and report manual fallback causes with Haiku as default — 2026-12-29
+- Opened [orca#93305](https://github.com/stablyai/orca/issues/93305) — [Feature): Pipe connector results privately to an approved local program — 2026-12-29
 - Merged [maillard#12](https://github.com/jtalborough/maillard/pull/12) — Item 137 — Default live advice and planning to Claude Opus 5.6 — 2026-12-26
 - Merged [maillard#13](https://github.com/jtalborough/maillard/pull/13) — Keep roast and safety monitors attached across reconnects and reset AI memory on charge — 2026-12-26
 - Updated [orca#6900](https://github.com/stablyai/orca/pull/6900) — feat(sidebar): add ascending/descending order to workspace sort — 2026-12-25
